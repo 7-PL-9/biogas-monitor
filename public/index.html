@@ -2002,42 +2002,18 @@
 
 </main>
 
-  <!-- AI Biogas Chat Assistant -->
-  <button type="button" class="ai-chat-button" onclick="toggleAiChat()" aria-label="Open AI Biogas Assistant">
+  <!-- BTIC AI Biogas Assistant: open the standalone AI website -->
+  <a
+    href="https://ai.bticiot.org"
+    class="ai-chat-button"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Open AI Biogas Assistant"
+    title="Open AI Biogas Assistant"
+    style="display:flex;align-items:center;justify-content:center;text-decoration:none;"
+  >
     🤖
-  </button>
-
-  <section class="ai-chat-box" id="aiChatBox" aria-label="AI Biogas Assistant">
-    <div class="ai-chat-header">
-      <div>
-        <strong id="aiChatTitle">AI Biogas Assistant / ជំនួយការជីវឧស្ម័ន</strong>
-        <small id="aiChatSubtitle">Ask in English or Khmer about biogas and sensor readings</small>
-      </div>
-      <button type="button" class="ai-chat-close" onclick="toggleAiChat()" aria-label="Close AI chat">×</button>
-    </div>
-
-    <div class="ai-chat-messages" id="aiChatMessages">
-      <div class="ai-message bot">
-        Hello! / សួស្តី! Ask me in English or Khmer about biogas, CH₄, CO₂, H₂S, pH, temperature, pressure, safety, and current dashboard readings.
-      </div>
-    </div>
-
-    <div class="ai-suggestions">
-      <button type="button" onclick="askSuggestion('What is biogas? / ជីវឧស្ម័នជាអ្វី?')">Biogas / ជីវឧស្ម័ន</button>
-      <button type="button" onclick="askSuggestion('Explain methane / ពន្យល់អំពីមេតាន')">Methane / មេតាន</button>
-      <button type="button" onclick="askSuggestion('Is my system normal? / ស្ថានភាពប្រព័ន្ធធម្មតាទេ?')">Status / ស្ថានភាព</button>
-      <button type="button" onclick="askSuggestion('Biogas safety tips / សុវត្ថិភាពជីវឧស្ម័ន')">Safety / សុវត្ថិភាព</button>
-    </div>
-
-    <div class="ai-chat-disclaimer">
-      Offline assistant for learning and dashboard explanation. អាចសួរជាភាសាខ្មែរ។ Check sensor calibration and reference analyser before final decisions.
-    </div>
-
-    <div class="ai-chat-input-row">
-      <input type="text" id="aiChatInput" placeholder="Ask about biogas... / សួរអំពីជីវឧស្ម័ន..." onkeydown="handleAiChatEnter(event)">
-      <button type="button" onclick="sendAiMessage()">Send / ផ្ញើ</button>
-    </div>
-  </section>
+  </a>
 
 
 <footer data-i18n="footerText">
